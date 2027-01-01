@@ -8,10 +8,11 @@
 
 별도 서버나 DB가 없는 정적 사이트이므로 Cloudflare Pages 무료 플랜(트래픽 무제한 · 상업용 공식 지원 · 자동 HTTPS)으로 운영할 수 있습니다.
 
-1. https://dash.cloudflare.com 로그인
-2. 왼쪽 메뉴 **Workers & Pages** → **Create** → **Pages** → **Import an existing Git repository**
-3. GitHub 저장소 `GJang80/jp-dental-leander` 선택
-4. 빌드 설정 입력 후 **Save and Deploy** 클릭
+1. https://github.com/GJang80/jp-dental-leander 페이지 오른쪽 위 **Fork** 버튼을 눌러 본인 GitHub 계정으로 저장소를 복사합니다. *(또는 `Code → Download ZIP`으로 내려받아 본인 GitHub의 새 저장소에 올리셔도 됩니다.)*
+2. https://dash.cloudflare.com 로그인
+3. 왼쪽 메뉴 **Workers & Pages** → **Create** → **Pages** → **Import an existing Git repository**
+4. 본인 GitHub 계정에 복사(Fork)한 `jp-dental-leander` 저장소 선택
+5. 빌드 설정 입력 후 **Save and Deploy** 클릭
    - **Framework preset**: `Astro` (또는 None)
    - **Build command**: `npm run build`
    - **Build output directory**: `dist`
