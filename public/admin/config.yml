@@ -4,7 +4,7 @@
 
 backend:
   name: github
-  repo: OWNER/REPOSITORY
+  repo: GJang80/jp-dental-leander
   branch: main
   commit_messages:
     update: "Update {{collection}} “{{slug}}”"
@@ -49,6 +49,7 @@ collections:
                 widget: object
                 fields: &bi
                   - { label: English, name: en, widget: string }
+                  - { label: Español, name: es, widget: string, required: false }
                   - { label: 한국어, name: ko, widget: string }
               - { label: 요일 (짧게), name: short, widget: object, fields: *bi }
               - { label: 여는 시간, name: open, widget: string, required: false, pattern: ['^$|^([01]\d|2[0-3]):[0-5]\d$', "24시간 형식으로 입력하세요. 예: 09:00"], hint: "24시간 형식 (예: 09:00). 휴무면 비워 두세요." }
@@ -72,6 +73,7 @@ collections:
                 widget: object
                 fields: &bitext
                   - { label: English, name: en, widget: text }
+                  - { label: Español, name: es, widget: text, required: false }
                   - { label: 한국어, name: ko, widget: text }
               - { label: 진료 항목, name: items, widget: list, summary: "{{fields.ko}}", fields: *bi }
               - { label: 사진, name: image, widget: image, choose_url: false }
@@ -178,6 +180,7 @@ collections:
                 widget: object
                 fields: &bimd
                   - { label: English, name: en, widget: markdown, buttons: [bold, italic, link, bulleted-list], editor_components: [], hint: "다른 페이지로 링크하려면 주소에 contact, about, services, new-patients, insurance, privacy-policy, directions(길찾기), booking(예약)을 쓰세요. {phone}, {email}을 쓰면 병원 정보의 전화번호·이메일이 링크로 들어갑니다." }
+                  - { label: Español, name: es, widget: markdown, buttons: [bold, italic, link, bulleted-list], editor_components: [], required: false }
                   - { label: 한국어, name: ko, widget: markdown, buttons: [bold, italic, link, bulleted-list], editor_components: [] }
               - label: 질문 목록
                 name: items
@@ -204,6 +207,7 @@ collections:
                 hint: "비워 두면 이 부분이 나오지 않습니다."
                 fields: &bimd_optional
                   - { label: English, name: en, widget: markdown, buttons: [bold, italic, link, bulleted-list], editor_components: [], required: false }
+                  - { label: Español, name: es, widget: markdown, buttons: [bold, italic, link, bulleted-list], editor_components: [], required: false }
                   - { label: 한국어, name: ko, widget: markdown, buttons: [bold, italic, link, bulleted-list], editor_components: [], required: false }
           - label: 결제 안내
             name: payment
@@ -387,11 +391,12 @@ collections:
                   - { label: 제목, name: title, widget: object, fields: *bi }
                   - { label: 설명, name: description, widget: object, fields: *bitext }
               - { label: 제목, name: title, widget: object, fields: *bi }
-              - label: 번역 안내 (한국어만)
+              - label: 번역 안내 (스페인어·한국어)
                 name: translationNote
                 widget: object
                 fields:
                   - { label: English, name: en, widget: string, required: false }
+                  - { label: Español, name: es, widget: text, required: false }
                   - { label: 한국어, name: ko, widget: text, required: false }
               - { label: 본문, name: body, widget: object, fields: *bimd }
           - label: 공통 문구
