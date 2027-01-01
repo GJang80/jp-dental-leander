@@ -1,0 +1,94 @@
+---
+import Layout from "./Layout.astro";
+import Icon from "../components/Icon.astro";
+import { localize, md, ui, type Lang, type Page } from "../lib/site";
+import aboutData from "../data/about.json";
+import { imageSize } from "../lib/images";
+
+interface Props {
+  lang: Lang;
+  page: Page;
+}
+const { lang, page } = Astro.props;
+const c = localize(aboutData, lang);
+const u = ui(lang);
+// Each strip photo carries its real proportions, so its column is the right width before the file arrives.
+const photos = await Promise.all(c.space.photos.map(async (ph: any) => ({ ...ph, size: await imageSize(ph.image) })));
+---
+<Layout {lang} {page} title={c.seo.title} description={c.seo.description} preloadImage={c.heroImage}>
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container page-hero-grid">
+      <div class="hero-copy">
+        <h1 id="page-title">{c.title}</h1>
+        <p class="lede">{c.lede}</p>
+      </div>
+      <div class="page-hero-photo"><img src={c.heroImage} alt="" fetchpriority="high" {...await imageSize(c.heroImage)}></div>
+    </div>
+  </section>
+
+  <section class="section" aria-label={c.title}>
+    <div class="container story">
+      <div class="prose" set:html={md(c.story, lang)} />
+      <div class="story-media">
+        <img src={c.storyImage} alt={c.storyImageAlt} width="1050" height="1400" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="expertise" style="padding-top:0" aria-labelledby="expertise-title">
+    <div class="container">
+      <h2 id="expertise-title">{c.expertise.title}</h2>
+      <p class="lead" style="margin-top:18px">{c.expertise.intro}</p>
+      <div class="figures">
+        {c.expertise.credentials.map((cr: any) => (
+          <div class="figure-item">
+            <span class="figure">{cr.figure}</span>
+            <p class="label">{cr.label}</p>
+            <p class="sub">{cr.sub}</p>
+          </div>
+        ))}
+      </div>
+      <div class="care-cols">
+        <h3>{c.care.title}</h3>
+        <div class="prose" set:html={md(c.care.body, lang)} />
+      </div>
+    </div>
+  </section>
+
+  <section class:list={["section tinted philosophy", c.philosophy.image && "has-photo"]} id="philosophy" style={c.philosophy.image ? `--photo:url("${c.philosophy.image}")` : undefined} aria-labelledby="philosophy-title">
+    <div class="container">
+      <h2 id="philosophy-title">{c.philosophy.title}</h2>
+      <p class="intro">{c.philosophy.intro}</p>
+      <blockquote>
+        <p class="serif-quote">&ldquo;{c.philosophy.quote}&rdquo;</p>
+        <footer translate="no">Dr. Jae Pi, DDS</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="section" id="space" aria-labelledby="space-title" data-reel>
+    <div class="container reel-head">
+      <div>
+        <h2 id="space-title">{c.space.title}</h2>
+        <p class="lead">{c.space.intro}</p>
+      </div>
+      {/* The arrows are added by the script and shown for a mouse. A touch screen swipes the strip. */}
+      <div class="reel-controls" hidden>
+        <button class="reel-btn" type="button" data-reel-prev aria-label={u.prevPhoto}><Icon name="arrow-right" class="flip" /></button>
+        <button class="reel-btn" type="button" data-reel-next aria-label={u.nextPhoto}><Icon name="arrow-right" /></button>
+      </div>
+    </div>
+    {/* A strip of photos the visitor scrolls sideways. Nothing moves by itself. */}
+    <div class="reel">
+      <ul class="reel-track" tabindex="0" aria-label={c.space.title}>
+        {photos.map((ph: any) => (
+          <li>
+            <img src={ph.image} alt={ph.alt} {...ph.size} style={ph.size.width ? `aspect-ratio: ${ph.size.width} / ${ph.size.height}` : undefined} loading="lazy">
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</main>
+</Layout>

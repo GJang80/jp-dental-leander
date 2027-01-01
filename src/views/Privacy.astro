@@ -1,0 +1,29 @@
+---
+import Layout from "./Layout.astro";
+import { localize, md, mdInline, type Lang, type Page } from "../lib/site";
+import pages from "../data/pages.json";
+
+interface Props {
+  lang: Lang;
+  page: Page;
+}
+const { lang, page } = Astro.props;
+const c = localize(pages.privacy, lang);
+---
+<Layout {lang} {page} title={c.seo.title} description={c.seo.description}>
+<main id="main">
+  <section class="page-title" aria-labelledby="page-title">
+    <div class="container">
+      <h1 id="page-title">{c.title}</h1>
+    </div>
+  </section>
+  <section class="section" style="padding-top:24px" aria-label={c.title}>
+    <div class="container">
+      <article class="legal">
+        {c.translationNote && <p class="legal-note" set:html={mdInline(c.translationNote, lang)} />}
+        <Fragment set:html={md(c.body, lang)} />
+      </article>
+    </div>
+  </section>
+</main>
+</Layout>

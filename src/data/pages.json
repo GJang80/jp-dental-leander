@@ -1,0 +1,103 @@
+{
+  "services": {
+    "seo": {
+      "title": {
+        "en": "Gentle Dental Care in Leander, TX | JP Dental",
+        "es": "Servicios Dentales en Leander, TX | JP Dental",
+        "ko": "진료 안내 | JP Dental of Leander"
+      },
+      "description": {
+        "en": "At JP Dental, we provide caring, personalized dental services to keep your smile healthy and bright in Leander.",
+        "es": "En JP Dental ofrecemos servicios dentales personalizados en Leander: prevención, restauraciones, ortodoncia, implantes y emergencias el mismo día.",
+        "ko": "검진, 스케일링, 충치 치료, 신경치료, 크라운, 교정, 임플란트, 응급 진료까지 리앤더 JP Dental에서 한국어로 받으세요."
+      }
+    },
+    "title": {
+      "en": "Our services",
+      "es": "Nuestros servicios",
+      "ko": "진료 안내"
+    },
+    "lede": {
+      "en": "Caring, personalized dental services to keep your smile healthy and bright.",
+      "es": "Atención dental cercana y personalizada para mantener tu sonrisa sana y luminosa.",
+      "ko": "검진부터 교정, 임플란트, 응급 진료까지 한곳에서 받으실 수 있습니다."
+    },
+    "insurance": {
+      "en": "We are a PPO-friendly dental office and work with most major PPO insurance plans. Our team is happy to verify your benefits and provide a clear estimate before treatment.",
+      "es": "Aceptamos la mayoría de los planes de seguro dental PPO. Nuestro equipo con gusto verifica tus beneficios y te da un presupuesto claro antes de comenzar.",
+      "ko": "대부분의 PPO 보험을 받습니다. 치료 전에 보장 내용을 확인하고 예상 비용을 알려 드립니다."
+    },
+    "image": "/assets/img/treatment-room.jpg"
+  },
+  "contact": {
+    "seo": {
+      "title": {
+        "en": "Friendly Local Care in Leander, TX | JP Dental",
+        "es": "Contacto y Ubicación en Leander, TX | JP Dental",
+        "ko": "문의·오시는 길 | JP Dental of Leander"
+      },
+      "description": {
+        "en": "JP Dental offers gentle, personalized dental care in Leander, TX. Our new office welcomes you with a warm smile and expert services.",
+        "es": "Comunícate con JP Dental of Leander al 737-359-0005. Hablamos español. Horario, dirección y cómo llegar.",
+        "ko": "리앤더 JP Dental 전화 737-359-0005. 한국어로 문의하세요. 진료 시간, 주소, 지도 안내."
+      }
+    },
+    "title": {
+      "en": "Contact us",
+      "es": "Contáctanos",
+      "ko": "문의하기"
+    },
+    "lede": {
+      "en": "Reach out to JP Dental of Leander today. We can help you in English, Spanish and Korean.",
+      "es": "Comunícate hoy con JP Dental of Leander. Podemos ayudarte en español, inglés y coreano.",
+      "ko": "한국어로 편하게 연락 주세요."
+    },
+    "image": "/assets/img/waiting-room.jpg",
+    "formTitle": {
+      "en": "Send us a message",
+      "es": "Envíanos un mensaje",
+      "ko": "문의 남기기"
+    },
+    "smsConsent": {
+      "en": "I agree to receive information text messages or emails from JP Dental of Leander regarding my dental care and appointments. Do you agree to receive text messages?",
+      "es": "Acepto recibir mensajes de texto informativos o correos electrónicos de JP Dental of Leander sobre mi atención dental y citas. ¿Aceptas recibir mensajes de texto?",
+      "ko": "JP Dental of Leander로부터 치과 진료 및 예약에 관한 안내 문자 또는 이메일을 받는 데 동의합니다. 문자 메시지 수신에 동의하십니까?"
+    }
+  },
+  "privacy": {
+    "seo": {
+      "title": {
+        "en": "Privacy Policy | JP Dental",
+        "es": "Política de Privacidad | JP Dental",
+        "ko": "개인정보 처리방침 | JP Dental"
+      },
+      "description": {
+        "en": "How JP Dental of Leander collects, uses and protects your information, and our SMS terms and conditions.",
+        "es": "Cómo JP Dental of Leander recopila, utiliza y protege tu información, y nuestros términos y condiciones de mensajes SMS.",
+        "ko": "JP Dental of Leander의 개인정보 수집·이용·보호 방침과 문자 메시지 이용약관입니다."
+      }
+    },
+    "title": {
+      "en": "Privacy Policy & SMS Terms and Conditions",
+      "es": "Política de Privacidad y Términos de SMS",
+      "ko": "개인정보 처리방침 및 SMS 이용약관"
+    },
+    "translationNote": {
+      "en": "",
+      "es": "Esta página es una traducción al español para tu comodidad. En caso de discrepancia entre esta traducción y la versión en inglés, prevalecerá la [versión en inglés](privacy-policy?lang=en).",
+      "ko": "이 페이지는 이해를 돕기 위한 한국어 번역본입니다. 번역본과 영문 원문의 내용이 다를 경우 [영문 원문](privacy-policy?lang=en)이 우선합니다."
+    },
+    "body": {
+      "en": "## 1. Information Collection and Use\n\nAt JP Dental of Leander, we are committed to protecting your privacy. We collect personal information, such as your name, email address, and phone number, only when voluntarily submitted by you through our website forms or during patient registration. This information is used solely to provide dental services, manage appointments, and communicate clinical updates.\n\n## 2. SMS/Text Messaging Communication\n\nBy providing your mobile number and opting in, you consent to receive text messages from JP Dental of Leander. These messages may include appointment reminders, follow-up care instructions, or office updates.\n\n- **Opt-In:** You may opt-in via our website forms or by texting START to JP Dental of Leander.\n- **Opt-Out:** You can cancel the SMS service at any time. Just text STOP to JP Dental of Leander. After you send the SMS message STOP to us, we will send you an SMS message to confirm that you have been unsubscribed. After this, you will no longer receive SMS messages from us.\n- **Help:** If you are experiencing issues with the messaging program you can reply with the keyword HELP for more assistance, or you can get help directly at {email} or {phone}.\n- **Frequency:** Message frequency varies based on your appointment schedule and needs.\n- **Rates:** Carriers are not liable for delayed or undelivered messages. As always, message and data rates may apply for any messages sent to you from us and to us from you.\n\n## 3. Data Privacy and Sharing\n\nWe value your privacy and do not sell or rent your personal information to third parties. All the above categories exclude text messaging originator opt-in data and consent; this information won’t be shared with any third parties. Personal information is used exclusively by our staff for the purpose of patient care and practice management. We do not share your information for marketing purposes with any external entities.\n\n## 4. Security\n\nWe implement a variety of security measures to maintain the safety of your personal information. Your data is stored in secure networks and is only accessible by a limited number of persons who have special access rights to such systems and are required to keep the information confidential.",
+      "es": "## 1. Recopilación y uso de información\n\nEn JP Dental of Leander nos comprometemos a proteger tu privacidad. Solo recopilamos información personal, como tu nombre, correo electrónico y número de teléfono, cuando la proporcionas voluntariamente mediante nuestros formularios web o durante tu registro como paciente. Esta información se utiliza exclusivamente para brindar servicios dentales, gestionar citas y comunicar actualizaciones clínicas.\n\n## 2. Comunicación por mensajes de texto (SMS)\n\nAl proporcionar tu número de teléfono móvil y dar tu consentimiento, aceptas recibir mensajes de texto de JP Dental of Leander. Estos mensajes pueden incluir recordatorios de citas, instrucciones de cuidado posterior o avisos de la clínica.\n\n- **Suscripción (Opt-In):** Puedes suscribirte mediante los formularios de nuestro sitio web o enviando la palabra START a JP Dental of Leander.\n- **Cancelación (Opt-Out):** Puedes cancelar el servicio de SMS en cualquier momento enviando STOP a JP Dental of Leander. Te enviaremos un mensaje de confirmación y dejarás de recibir nuestros mensajes de texto.\n- **Ayuda:** Si tienes algún problema con el servicio de mensajes, responde con la palabra HELP o comunícate directamente con nosotros en {email} o al {phone}.\n- **Frecuencia:** La frecuencia de los mensajes varía según tus citas y necesidades.\n- **Tarifas:** Los operadores telefónicos no son responsables por mensajes retrasados o no entregados. Pueden aplicarse tarifas estándar de mensajes y datos.\n\n## 3. Privacidad y uso compartido de datos\n\nValoramos tu privacidad y no vendemos ni alquilamos tu información personal a terceros. Las categorías anteriores excluyen los datos de suscripción y consentimiento de mensajes de texto; dicha información nunca se compartirá con terceros. Tu información es utilizada únicamente por nuestro personal para tu atención dental y la gestión de la clínica.\n\n## 4. Seguridad\n\nImplementamos diversas medidas de seguridad para proteger tu información personal. Tus datos se almacenan en redes seguras a las que solo tiene acceso personal autorizado obligado a mantener la confidencialidad.",
+      "ko": "## 1. 정보 수집 및 이용\n\nJP Dental of Leander는 여러분의 개인정보 보호를 위해 최선을 다합니다. 저희는 이름, 이메일 주소, 전화번호 등의 개인정보를 웹사이트 양식이나 환자 등록 시 직접 제출하신 경우에만 수집합니다. 이 정보는 치과 진료 제공, 예약 관리, 진료 관련 안내 목적으로만 사용됩니다.\n\n## 2. SMS/문자 메시지 수신\n\n휴대폰 번호를 제공하고 수신에 동의하시면 JP Dental of Leander로부터 문자 메시지를 받는 데 동의하시는 것입니다. 메시지에는 예약 알림, 치료 후 관리 안내, 병원 소식 등이 포함될 수 있습니다.\n\n- **수신 동의:** 웹사이트 양식을 통해 또는 JP Dental of Leander에 START라고 문자를 보내 수신에 동의하실 수 있습니다.\n- **수신 거부:** 언제든지 SMS 서비스를 해지하실 수 있습니다. JP Dental of Leander에 STOP이라고 문자를 보내 주세요. STOP 메시지를 보내시면 수신 거부가 완료되었음을 확인하는 문자를 보내 드리며, 이후에는 더 이상 문자를 받지 않으십니다.\n- **도움말:** 문자 서비스 이용에 문제가 있으시면 HELP라고 답장하시거나, {email} 또는 {phone}로 직접 문의해 주세요.\n- **발송 빈도:** 메시지 발송 빈도는 예약 일정과 필요에 따라 달라집니다.\n- **요금:** 통신사는 메시지 지연 또는 미전송에 대해 책임지지 않습니다. 저희와 주고받는 모든 메시지에는 메시지 및 데이터 요금이 부과될 수 있습니다.\n\n## 3. 개인정보 보호 및 공유\n\n저희는 여러분의 개인정보를 소중히 여기며, 개인정보를 제3자에게 판매하거나 대여하지 않습니다. 위의 모든 항목에서 문자 메시지 발신자의 수신 동의 데이터와 동의 정보는 제외되며, 이 정보는 어떤 제3자와도 공유되지 않습니다. 개인정보는 환자 진료 및 병원 운영 목적으로 저희 직원만 사용합니다. 마케팅 목적으로 외부 업체와 정보를 공유하지 않습니다.\n\n## 4. 보안\n\n저희는 개인정보를 안전하게 지키기 위해 다양한 보안 조치를 시행하고 있습니다. 데이터는 보안 네트워크에 저장되며, 해당 시스템에 대한 특별 접근 권한을 가지고 정보를 기밀로 유지할 의무가 있는 제한된 인원만 접근할 수 있습니다."
+    }
+  },
+  "shared": {
+    "tagline": {
+      "en": "Gentle, personalized dental care for families in Leander, TX.",
+      "es": "Atención dental amable y personalizada para familias en Leander, TX.",
+      "ko": "한국어로 진료하는 리앤더 우리 가족 치과"
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "seo": {
+    "title": {
+      "en": "Insurance | JP Dental",
+      "es": "Seguros y Precios | JP Dental",
+      "ko": "보험·비용 안내 | JP Dental"
+    },
+    "description": {
+      "en": "JP Dental of Leander welcomes virtually all dental PPO plans. See accepted plans, how we help with your benefits, and prices without insurance.",
+      "es": "JP Dental of Leander acepta prácticamente todos los planes dentales PPO. Consulta planes aceptados, verificación gratuita y precios sin seguro.",
+      "ko": "거의 모든 PPO 치과 보험을 받습니다. 받는 보험 목록과 보험 없이 오실 때 비용을 확인하세요. 한국어로 안내해 드립니다."
+    }
+  },
+  "title": {
+    "en": "Insurance & financial information",
+    "es": "Seguros e información financiera",
+    "ko": "보험·비용 안내"
+  },
+  "lede": {
+    "en": "We welcome virtually all PPO dental insurance plans.",
+    "es": "Aceptamos prácticamente todos los planes de seguro dental PPO.",
+    "ko": "PPO 치과 보험이 있으시면 거의 다 됩니다."
+  },
+  "image": "/assets/img/insurance.jpg",
+  "intro": {
+    "en": "At JP Dental of Leander, we believe high-quality dental care should be straightforward and accessible. We accept and file claims for virtually all Dental PPO plans, including major commercial networks, federal and state employee plans, and military family programs.",
+    "es": "En JP Dental of Leander creemos que el cuidado dental de calidad debe ser claro y accesible. Aceptamos y tramitamos reclamos para prácticamente todos los planes dentales PPO, incluidas las principales redes comerciales, planes de empleados públicos y programas para familias militares.",
+    "ko": "직장 보험, 공무원 보험, 군인 가족 보험까지 폭넓게 받습니다. 복잡한 보험 청구는 저희가 대신해 드립니다."
+  },
+  "plans": {
+    "title": {
+      "en": "Accepted insurance plans",
+      "es": "Seguros dentales aceptados",
+      "ko": "받는 보험"
+    },
+    "groups": [
+      {
+        "name": {
+          "en": "Commercial PPO plans",
+          "es": "Planes PPO comerciales",
+          "ko": "일반 PPO 보험 (직장·개인)"
+        },
+        "items": [
+          { "en": "Delta Dental (PPO & Premier)", "es": "Delta Dental (PPO y Premier)", "ko": "Delta Dental (PPO & Premier)" },
+          { "en": "Blue Cross Blue Shield (BCBSTX, Anthem & Federal Employee Program)", "es": "Blue Cross Blue Shield (BCBSTX, Anthem y Programa Federal)", "ko": "Blue Cross Blue Shield (BCBSTX, Anthem, 연방 공무원 프로그램)" },
+          { "en": "Aetna Dental PPO", "es": "Aetna Dental PPO", "ko": "Aetna Dental PPO" },
+          { "en": "Cigna Dental PPO", "es": "Cigna Dental PPO", "ko": "Cigna Dental PPO" },
+          { "en": "MetLife (PDP / PDP Plus)", "es": "MetLife (PDP / PDP Plus)", "ko": "MetLife (PDP / PDP Plus)" },
+          { "en": "Guardian Dental PPO", "es": "Guardian Dental PPO", "ko": "Guardian Dental PPO" },
+          { "en": "UnitedHealthcare (UHC)", "es": "UnitedHealthcare (UHC)", "ko": "UnitedHealthcare (UHC)" },
+          { "en": "Pacific Life", "es": "Pacific Life", "ko": "Pacific Life" },
+          { "en": "Principal Financial Group", "es": "Principal Financial Group", "ko": "Principal Financial Group" },
+          { "en": "Ameritas", "es": "Ameritas", "ko": "Ameritas" },
+          { "en": "Lincoln Financial", "es": "Lincoln Financial", "ko": "Lincoln Financial" },
+          { "en": "Sun Life Financial / DHA", "es": "Sun Life Financial / DHA", "ko": "Sun Life Financial / DHA" },
+          { "en": "Humana Dental PPO", "es": "Humana Dental PPO", "ko": "Humana Dental PPO" }
+        ]
+      },
+      {
+        "name": {
+          "en": "Federal, state & public employee plans",
+          "es": "Planes para empleados federales, estatales y públicos",
+          "ko": "공무원·교직원 보험"
+        },
+        "items": [
+          { "en": "GEHA Connection Dental Federal", "es": "GEHA Connection Dental Federal", "ko": "GEHA Connection Dental Federal" },
+          { "en": "FEDVIP (BCBS FEP Dental, Delta Dental Federal, MetLife Federal)", "es": "FEDVIP (BCBS FEP Dental, Delta Dental Federal, MetLife Federal)", "ko": "FEDVIP (BCBS FEP Dental, Delta Dental Federal, MetLife Federal)" },
+          { "en": "State of Texas Employees (ERS / TexFlex Dental)", "es": "Empleados del Estado de Texas (ERS / TexFlex Dental)", "ko": "텍사스 주 공무원 (ERS / TexFlex Dental)" },
+          { "en": "Leander ISD & Round Rock ISD Staff Dental Plans", "es": "Planes dentales para personal de Leander ISD y Round Rock ISD", "ko": "Leander ISD·Round Rock ISD 교직원 치과 보험" },
+          { "en": "City of Leander & City of Austin Municipal Employee Plans", "es": "Planes para empleados municipales de Leander y Austin", "ko": "리앤더 시·오스틴 시 공무원 보험" }
+        ]
+      },
+      {
+        "name": {
+          "en": "Military & veteran PPO plans",
+          "es": "Planes PPO militares y para veteranos",
+          "ko": "군인·재향군인 보험"
+        },
+        "items": [
+          { "en": "Tricare Dental Program (TDP), administered by United Concordia for military dependents, Guard, and Reserve", "es": "Tricare Dental Program (TDP), administrado por United Concordia para dependientes militares, Guardia y Reserva", "ko": "Tricare Dental Program (TDP): 군인 가족, 주방위군, 예비군 대상, United Concordia 운영" },
+          { "en": "United Concordia Dental PPO", "es": "United Concordia Dental PPO", "ko": "United Concordia Dental PPO" },
+          { "en": "VADIP (VA Dental Insurance Plan via Delta Dental or MetLife)", "es": "VADIP (Plan Dental para Veteranos a través de Delta Dental o MetLife)", "ko": "VADIP (Delta Dental 또는 MetLife를 통한 재향군인 치과 보험)" },
+          { "en": "FEDVIP Dental Plans (for military retirees and their families)", "es": "Planes dentales FEDVIP (para militares retirados y sus familias)", "ko": "FEDVIP 치과 보험 (퇴역 군인과 가족 대상)" }
+        ]
+      }
+    ]
+  },
+  "notListed": {
+    "title": {
+      "en": "Don’t see your plan listed?",
+      "es": "¿No ves tu plan en la lista?",
+      "ko": "목록에 없는 보험인가요?"
+    },
+    "text": {
+      "en": "There are hundreds of regional umbrella networks and employer-sponsored PPO options. If your insurance card has a PPO logo, we almost certainly accept it.",
+      "es": "Existen cientos de redes regionales y opciones PPO patrocinadas por empleadores. Si tu tarjeta de seguro dice PPO, casi con seguridad lo aceptamos.",
+      "ko": "PPO 보험은 종류가 수백 가지라 다 적지 못했습니다. 보험 카드에 PPO라고 적혀 있으면 거의 다 되니 편하게 물어보세요."
+    }
+  },
+  "benefits": {
+    "title": {
+      "en": "How we help you maximize your benefits",
+      "es": "Cómo te ayudamos a aprovechar tu seguro",
+      "ko": "어려운 미국 보험, 저희가 도와드립니다"
+    },
+    "items": [
+      {
+        "title": {
+          "en": "Complimentary benefits check",
+          "es": "Verificación gratuita de beneficios",
+          "ko": "보장 내용 무료 확인"
+        },
+        "text": {
+          "en": "Share your Member ID, Group Number, and Date of Birth prior to your appointment, and our team will verify your active coverage, annual maximums, and co-pay details at no charge.",
+          "es": "Compártenos tu Member ID, número de grupo y fecha de nacimiento antes de tu cita, y nuestro equipo verificará tu cobertura, máximos anuales y copagos sin costo.",
+          "ko": "예약 전에 보험 카드의 Member ID와 Group Number, 생년월일을 알려 주세요. 보험이 유효한지, 연간 한도와 본인 부담금(co-pay)이 얼마인지 무료로 확인해 드립니다."
+        }
+      },
+      {
+        "title": {
+          "en": "Direct electronic claim filing",
+          "es": "Presentación electrónica de reclamos",
+          "ko": "청구는 저희가"
+        },
+        "text": {
+          "en": "We submit all claims and supporting clinical documentation electronically on your behalf so you do not have to handle paperwork or reimbursement requests yourself.",
+          "es": "Enviamos todos los reclamos y la documentación clínica de forma electrónica en tu nombre para que no tengas que lidiar con trámites ni reembolsos.",
+          "ko": "필요한 서류까지 전자로 직접 제출합니다. 환자분이 따로 청구하거나 환급을 신청하실 필요가 없습니다."
+        }
+      },
+      {
+        "title": {
+          "en": "Upfront, transparent cost estimates",
+          "es": "Presupuestos claros desde el inicio",
+          "ko": "비용은 치료 전에"
+        },
+        "text": {
+          "en": "You will always receive a clear breakdown of estimated insurance coverage and any expected out-of-pocket costs before treatment begins.",
+          "es": "Siempre recibirás un desglose claro de lo que cubre tu seguro y cualquier costo estimado antes de comenzar el tratamiento.",
+          "ko": "보험에서 나오는 금액과 직접 내실 금액을 치료 시작 전에 알려 드립니다."
+        }
+      }
+    ]
+  },
+  "noInsurance": {
+    "title": {
+      "en": "No insurance?",
+      "es": "¿Sin seguro dental?",
+      "ko": "보험이 없으셔도 괜찮습니다"
+    },
+    "image": "/assets/img/waiting-room.jpg",
+    "items": [
+      {
+        "price": "$99",
+        "name": {
+          "en": "New patients",
+          "es": "Nuevos pacientes",
+          "ko": "처음 오시는 분"
+        },
+        "text": {
+          "en": "X-ray, exams and cleaning. Excludes deep cleaning.",
+          "es": "Radiografías, examen y limpieza. No incluye limpieza profunda.",
+          "ko": "엑스레이, 검진, 스케일링 포함. 딥 클리닝(잇몸 치료)은 별도입니다."
+        }
+      },
+      {
+        "price": "$99",
+        "name": {
+          "en": "Returning patients",
+          "es": "Pacientes habituales",
+          "ko": "다시 오시는 분"
+        },
+        "text": {
+          "en": "Exam and cleaning, and we will take X-rays as necessary.",
+          "es": "Examen y limpieza; tomaremos radiografías si son necesarias.",
+          "ko": "검진과 스케일링. 엑스레이는 필요할 때 찍습니다."
+        }
+      },
+      {
+        "price": "$49",
+        "name": {
+          "en": "Emergency exams",
+          "es": "Examen de emergencia",
+          "ko": "응급 검진"
+        },
+        "text": {
+          "en": "For tooth pain or other urgent dental problems.",
+          "es": "Para dolor de muela u otros problemas dentales urgentes.",
+          "ko": "갑자기 이가 아프거나 급한 문제가 생겼을 때."
+        }
+      }
+    ]
+  },
+  "verify": {
+    "title": {
+      "en": "Ready to verify your coverage?",
+      "es": "¿Listo para verificar tu cobertura?",
+      "ko": "내 보험이 되는지 궁금하세요?"
+    },
+    "text": {
+      "en": "Call or text our office at {phone}, or schedule your visit online today.",
+      "es": "Llámanos o envíanos un mensaje al {phone}, o reserva tu cita en línea hoy mismo.",
+      "ko": "{phone}로 전화나 문자를 주세요. 한국어로 안내해 드립니다."
+    }
+  }
+}

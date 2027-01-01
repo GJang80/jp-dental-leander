@@ -1,0 +1,105 @@
+---
+import Layout from "./Layout.astro";
+import Icon from "../components/Icon.astro";
+import { localize, type Lang, type Page } from "../lib/site";
+import insurance from "../data/insurance.json";
+import { imageSize } from "../lib/images";
+
+interface Props {
+  lang: Lang;
+  page: Page;
+}
+const { lang, page } = Astro.props;
+const c = localize(insurance, lang);
+const totalGroups = String(c.plans.groups.length).padStart(2, "0");
+---
+<Layout {lang} {page} title={c.seo.title} description={c.seo.description} preloadImage={c.image || undefined}>
+<main id="main">
+  {c.image ? (
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container page-hero-grid">
+        <div class="hero-copy">
+          <h1 id="page-title">{c.title}</h1>
+          <p class="lede">{c.lede}</p>
+        </div>
+        <div class="page-hero-photo"><img src={c.image} alt="" fetchpriority="high" {...await imageSize(c.image)}></div>
+      </div>
+    </section>
+  ) : (
+    <section class="page-title" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title">{c.title}</h1>
+        <p class="lede">{c.lede}</p>
+      </div>
+    </section>
+  )}
+
+  <section class="section" style={c.image ? undefined : "padding-top:32px"} aria-labelledby="plans-title">
+    <div class="container">
+      <p class="lead">{c.intro}</p>
+      <h2 id="plans-title" style="margin-top:64px">{c.plans.title}</h2>
+      {c.plans.groups.map((group: any, idx: number) => (
+        <section class="svc-cat ins-group">
+          <div class="ins-group-head">
+            <p class="ins-index" aria-hidden="true">
+              <span>{String(idx + 1).padStart(2, "0")}</span>
+              <span class="svc-index-sep">/</span>
+              <span>{totalGroups}</span>
+            </p>
+            <h3>{group.name}</h3>
+          </div>
+          <ul class="svc-items ins-items">
+            {group.items.map((item: string) => (
+              <li>
+                <span class="svc-check" aria-hidden="true"><Icon name="check" /></span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+      <div class="ins-unlisted">
+        <h3>{c.notListed.title}</h3>
+        <p>{c.notListed.text}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class:list={["section tinted no-insurance", c.noInsurance.image && "has-photo"]} style={c.noInsurance.image ? `--photo:url("${c.noInsurance.image}")` : undefined} aria-labelledby="no-insurance-title">
+    <div class="container">
+      <h2 id="no-insurance-title">{c.noInsurance.title}</h2>
+      <div class="visit-types is-three">
+        {c.noInsurance.items.map((offer: any) => (
+          <article class="visit-type">
+            <p class="price">{offer.price}</p>
+            <h3>{offer.name}</h3>
+            <p>{offer.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="benefits-title">
+    <div class="container ins-benefits-split">
+      <div class="ins-benefits-media">
+        <img src="/assets/img/reception.jpg" alt="" width="1215" height="911" loading="lazy">
+      </div>
+      <div class="ins-benefits-copy">
+        <h2 id="benefits-title">{c.benefits.title}</h2>
+        <ol class="ins-benefits-list">
+          {c.benefits.items.map((b: any, idx: number) => (
+            <li>
+              <span class="ins-benefit-num" aria-hidden="true">{String(idx + 1).padStart(2, "0")}</span>
+              <div>
+                <h3>{b.title}</h3>
+                <p>{b.text}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+</main>
+</Layout>

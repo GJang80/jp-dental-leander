@@ -1,0 +1,154 @@
+{
+  "categories": [
+    {
+      "id": "preventive",
+      "name": {
+        "en": "Preventive Care",
+        "es": "Cuidado Preventivo",
+        "ko": "검진·예방"
+      },
+      "summary": {
+        "en": "Exams, cleanings, digital X-rays, oral cancer screenings, fluoride and sealants",
+        "es": "Exámenes, limpiezas, radiografías digitales, detección de cáncer oral, flúor y selladores",
+        "ko": "정기 검진, 스케일링, 엑스레이, 불소, 실런트"
+      },
+      "image": "/assets/img/services/preventive.jpg",
+      "imageAlt": {
+        "en": "Close-up of a toothbrush with toothpaste",
+        "es": "Primer plano de un cepillo de dientes con pasta dental",
+        "ko": "치약을 짠 칫솔"
+      },
+      "items": [
+        { "en": "Comprehensive Dental Exams", "es": "Exámenes dentales completos", "ko": "처음 오신 분 종합 검진" },
+        { "en": "Routine Dental Exams", "es": "Exámenes dentales de rutina", "ko": "정기 검진" },
+        { "en": "Dental Cleanings (Prophylaxis)", "es": "Limpiezas dentales (profilaxis)", "ko": "스케일링" },
+        { "en": "Digital X-Rays", "es": "Radiografías digitales", "ko": "디지털 엑스레이" },
+        { "en": "Oral Cancer Screenings", "es": "Exámenes de detección de cáncer oral", "ko": "구강암 검진" },
+        { "en": "Fluoride Treatments", "es": "Tratamientos con flúor", "ko": "불소 도포" },
+        { "en": "Dental Sealants", "es": "Selladores dentales", "ko": "실런트 (어금니 홈 메우기)" }
+      ]
+    },
+    {
+      "id": "restorative",
+      "name": {
+        "en": "Restorative Services",
+        "es": "Odontología Restauradora",
+        "ko": "충치·잇몸·보철"
+      },
+      "summary": {
+        "en": "Tooth-colored fillings, crowns, bridges, root canals, extractions, gum care and dentures",
+        "es": "Empastes del color del diente, coronas, puentes, endodoncias, extracciones, encías y dentaduras",
+        "ko": "레진, 크라운, 브릿지, 신경치료, 발치, 잇몸 치료, 틀니"
+      },
+      "image": "/assets/img/services/restorative.jpg",
+      "imageAlt": {
+        "en": "Dental instruments on a tray",
+        "es": "Instrumentos dentales sobre una bandeja",
+        "ko": "쟁반 위의 치과 기구"
+      },
+      "items": [
+        { "en": "Tooth-Colored Fillings", "es": "Empastes del color del diente", "ko": "레진 (치아 색 충전)" },
+        { "en": "Tooth Extractions", "es": "Extracciones dentales", "ko": "발치" },
+        { "en": "Periodontal Scaling & Root Planing", "es": "Limpieza profunda periodontal", "ko": "잇몸 치료 (딥 클리닝)" },
+        { "en": "Dental Crowns", "es": "Coronas dentales", "ko": "크라운" },
+        { "en": "Dental Bridges", "es": "Puentes dentales", "ko": "브릿지" },
+        { "en": "Root Canal Therapy", "es": "Tratamiento de conducto (endodoncia)", "ko": "신경치료" },
+        { "en": "Full & Partial Dentures", "es": "Dentaduras completas y parciales", "ko": "전체·부분 틀니" }
+      ]
+    },
+    {
+      "id": "orthodontic",
+      "name": {
+        "en": "Orthodontic Services",
+        "es": "Ortodoncia",
+        "ko": "치아교정"
+      },
+      "summary": {
+        "en": "Consultations, traditional braces and clear aligners such as Invisalign®",
+        "es": "Consultas, brackets tradicionales y alineadores transparentes como Invisalign®",
+        "ko": "교정 상담, 일반 교정, 인비절라인® 같은 투명 교정"
+      },
+      "image": "/assets/img/services/orthodontic.jpg",
+      "imageAlt": {
+        "en": "A clear aligner on a white surface",
+        "es": "Un alineador transparente sobre una superficie blanca",
+        "ko": "흰 바탕 위의 투명 교정 장치"
+      },
+      "items": [
+        { "en": "Orthodontic Consultations", "es": "Consultas de ortodoncia", "ko": "교정 상담" },
+        { "en": "Traditional Braces", "es": "Brackets tradicionales", "ko": "일반 교정 (브라켓)" },
+        { "en": "Clear Aligners (e.g., Invisalign®)", "es": "Alineadores transparentes (ej. Invisalign®)", "ko": "투명 교정 (인비절라인® 등)" }
+      ]
+    },
+    {
+      "id": "implants",
+      "name": {
+        "en": "Implant Services",
+        "es": "Implantes Dentales",
+        "ko": "임플란트"
+      },
+      "summary": {
+        "en": "Implant consultations and dental implants",
+        "es": "Consultas y colocación de implantes dentales",
+        "ko": "임플란트 상담과 시술"
+      },
+      "image": "/assets/img/services/implants.jpg",
+      "imageAlt": {
+        "en": "Hands holding a dental implant model",
+        "es": "Manos sosteniendo un modelo de implante dental",
+        "ko": "임플란트 모형을 든 손"
+      },
+      "items": [
+        { "en": "Dental Implant Consultations", "es": "Consultas de implantes dentales", "ko": "임플란트 상담" },
+        { "en": "Dental Implants", "es": "Implantes dentales", "ko": "임플란트 시술" }
+      ]
+    },
+    {
+      "id": "cosmetic",
+      "name": {
+        "en": "Cosmetic and Additional Services",
+        "es": "Estética y Servicios Adicionales",
+        "ko": "미백·이갈이·수면무호흡"
+      },
+      "summary": {
+        "en": "Teeth whitening, night guards and sleep apnea treatments",
+        "es": "Blanqueamiento dental, protectores nocturnos y tratamientos para la apnea del sueño",
+        "ko": "치아 미백, 이갈이 장치, 수면무호흡 치료"
+      },
+      "image": "/assets/img/services/cosmetic.jpg",
+      "imageAlt": {
+        "en": "Teeth before and after whitening",
+        "es": "Dientes antes y después del blanqueamiento",
+        "ko": "미백 전과 후의 치아"
+      },
+      "items": [
+        { "en": "Teeth Whitening", "es": "Blanqueamiento dental", "ko": "치아 미백" },
+        { "en": "Night Guards", "es": "Protectores nocturnos (bruxismo)", "ko": "이갈이 장치 (나이트 가드)" },
+        { "en": "Sleep Apnea Treatments", "es": "Tratamientos para la apnea del sueño", "ko": "수면무호흡 치료" }
+      ]
+    },
+    {
+      "id": "emergency",
+      "name": {
+        "en": "Emergency & Same-Day Care",
+        "es": "Emergencias y Mismo Día",
+        "ko": "응급·당일 진료"
+      },
+      "summary": {
+        "en": "Tooth pain relief and same-day treatments",
+        "es": "Alivio del dolor de muela y tratamientos el mismo día",
+        "ko": "갑작스러운 치통, 당일 치료"
+      },
+      "image": "/assets/img/services/emergency.jpg",
+      "imageAlt": {
+        "en": "A gloved hand holding a model of a damaged tooth",
+        "es": "Una mano con guante sosteniendo un modelo de diente dañado",
+        "ko": "손상된 치아 모형을 든 장갑 낀 손"
+      },
+      "items": [
+        { "en": "Tooth Pain Relief", "es": "Alivio del dolor dental", "ko": "치통 응급 처치" },
+        { "en": "Same-Day Treatments", "es": "Tratamientos el mismo día", "ko": "당일 치료" }
+      ]
+    }
+  ]
+}

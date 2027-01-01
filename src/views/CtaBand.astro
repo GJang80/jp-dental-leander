@@ -1,0 +1,22 @@
+---
+import Icon from "../components/Icon.astro";
+import { clinic, mdInline, telHref, ui, type Lang } from "../lib/site";
+
+interface Props {
+  lang: Lang;
+  title: string;
+  text: string;
+}
+const { lang, title, text } = Astro.props;
+const u = ui(lang);
+---
+<section class="section tinted cta-band" aria-labelledby="cta-title">
+  <div class="container">
+    <h2 id="cta-title">{title}</h2>
+    <p set:html={mdInline(text, lang)} />
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href={clinic.bookingUrl} target="_blank" rel="noopener">{u.bookVisit}<span class="sr-only"> {u.newTab}</span></a>
+      <a class="btn btn-secondary" href={telHref}><Icon name="phone" />{u.callNumber(clinic.phone)}</a>
+    </div>
+  </div>
+</section>

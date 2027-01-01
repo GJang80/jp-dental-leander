@@ -1,0 +1,196 @@
+{
+  "seo": {
+    "title": {
+      "en": "New Patients & Insurance | JP Dental of Leander",
+      "es": "Nuevos Pacientes | JP Dental of Leander",
+      "ko": "처음 오시는 분 | JP Dental of Leander"
+    },
+    "description": {
+      "en": "What to expect at your first visit to JP Dental of Leander, how to book, and how we work with your PPO dental insurance.",
+      "es": "Qué esperar en tu primera visita a JP Dental of Leander, cómo reservar cita y cómo trabajamos con tu seguro dental PPO.",
+      "ko": "JP Dental of Leander에 처음 오시는 분을 위한 예약 방법, 첫 진료 순서, 보험 안내입니다."
+    }
+  },
+  "title": {
+    "en": "New patients",
+    "es": "Nuevos pacientes",
+    "ko": "처음 오시는 분"
+  },
+  "lede": {
+    "en": "Everything you need for your first visit to JP Dental of Leander.",
+    "es": "Todo lo que necesitas saber para tu primera visita a JP Dental of Leander.",
+    "ko": "예약부터 첫 진료까지, 이렇게 진행됩니다."
+  },
+  "image": "/assets/img/new-patients.jpg",
+  "steps": {
+    "title": {
+      "en": "What to expect",
+      "es": "Qué esperar en tu visita",
+      "ko": "첫 진료 순서"
+    },
+    "items": [
+      {
+        "title": {
+          "en": "Book online or call",
+          "es": "Reserva en línea o llama",
+          "ko": "예약"
+        },
+        "text": {
+          "en": "Pick a time on our [online booking page](booking), or call us at {phone}.",
+          "es": "Elige un horario en nuestra [página de reservas en línea](booking) o llámanos al {phone}. Hablamos español.",
+          "ko": "[온라인](booking)으로 시간을 고르시거나 {phone}로 전화 주세요. 한국어로 하셔도 됩니다."
+        },
+        "image": "/assets/img/steps/booking.jpg"
+      },
+      {
+        "title": {
+          "en": "We check your benefits",
+          "es": "Verificamos tu seguro",
+          "ko": "보험 확인"
+        },
+        "text": {
+          "en": "Our team is happy to verify your insurance benefits and give you a clear estimate before treatment.",
+          "es": "Nuestro equipo verifica tus beneficios de seguro sin costo y te ofrece un presupuesto claro antes del tratamiento.",
+          "ko": "보장 내용을 저희가 확인하고 예상 비용을 알려 드립니다."
+        },
+        "image": "/assets/img/steps/benefits.jpg"
+      },
+      {
+        "title": {
+          "en": "Your 1-hour visit with Dr. Pi",
+          "es": "Tu cita de 1 hora con el Dr. Pi",
+          "ko": "첫 진료 1시간"
+        },
+        "text": {
+          "en": "Your first visit is a 60-minute appointment: a comprehensive exam, X-rays if needed, and a professional cleaning. No double booking, no rushing.",
+          "es": "Tu primera cita dura 60 minutos: examen completo, radiografías si son necesarias y limpieza profesional. Sin citas dobles ni prisas.",
+          "ko": "검진과 스케일링을 받으십니다. 다른 환자와 겹치지 않아 여유롭습니다."
+        },
+        "image": "/assets/img/steps/visit.jpg"
+      },
+      {
+        "title": {
+          "en": "Your treatment plan",
+          "es": "Tu plan de tratamiento",
+          "ko": "치료 계획"
+        },
+        "text": {
+          "en": "If you need further care, Dr. Pi explains a thoughtful, individualized treatment plan and what it will cost.",
+          "es": "Si necesitas algún tratamiento adicional, el Dr. Pi te explica con calma un plan personalizado y su costo exacto.",
+          "ko": "더 필요한 치료가 있으면 원장이 직접 설명하고, 비용도 미리 알려 드립니다."
+        },
+        "image": "/assets/img/steps/plan.jpg"
+      }
+    ]
+  },
+  "faq": {
+    "title": {
+      "en": "Common questions",
+      "es": "Preguntas frecuentes",
+      "ko": "자주 묻는 질문"
+    },
+    "intro": {
+      "en": "Can’t find your answer? Call {phone} or [send us a message](contact).",
+      "es": "¿No encuentras tu respuesta? Llámanos al {phone} o [envíanos un mensaje](contact).",
+      "ko": "더 궁금한 점은 {phone}로 전화하시거나 [문의를 남겨 주세요](contact)."
+    },
+    "items": [
+      {
+        "question": {
+          "en": "Do you accept my dental insurance?",
+          "es": "¿Aceptan mi seguro dental?",
+          "ko": "제 보험도 되나요?"
+        },
+        "answer": {
+          "en": "We accept and file claims for virtually all dental PPO plans and verify your benefits for you. See [accepted plans and prices without insurance](insurance).",
+          "es": "Aceptamos y tramitamos reclamos para prácticamente todos los planes dentales PPO y verificamos tus beneficios por ti. Consulta [los planes aceptados y precios sin seguro](insurance).",
+          "ko": "PPO 치과 보험이면 거의 다 됩니다. 보장 내용을 저희가 확인하고, 청구도 대신해 드립니다. [받는 보험과 보험 없이 오실 때 비용](insurance)을 확인해 보세요."
+        }
+      },
+      {
+        "question": {
+          "en": "How long is an appointment?",
+          "es": "¿Cuánto dura una cita?",
+          "ko": "진료는 얼마나 걸리나요?"
+        },
+        "answer": {
+          "en": "We schedule standard 1-hour appointments. Dr. Pi sees one patient at a time, so there is no double booking and no rushing between rooms.",
+          "es": "Programamos citas estándar de 1 hora. El Dr. Pi atiende a un solo paciente a la vez, sin citas dobles ni apuros entre salas.",
+          "ko": "보통 1시간으로 예약합니다. 그 시간에는 다른 환자를 받지 않으니 기다리거나 서두르실 일이 없습니다."
+        }
+      },
+      {
+        "question": {
+          "en": "Do you see children and families?",
+          "es": "¿Atienden a niños y familias?",
+          "ko": "아이도 진료하나요?"
+        },
+        "answer": {
+          "en": "Yes. Dr. Pi provides a wide range of treatments for patients of all ages, from routine family dentistry to complex restorative work.",
+          "es": "Sí. El Dr. Pi atiende a pacientes de todas las edades, desde niños hasta adultos mayores, en un ambiente cómodo para toda la familia.",
+          "ko": "네, 아이부터 어르신까지 모두 진료합니다. 가족이 함께 오셔도 좋습니다."
+        }
+      },
+      {
+        "question": {
+          "en": "I have tooth pain. Can I be seen today?",
+          "es": "Tengo dolor de muela. ¿Me pueden atender hoy?",
+          "ko": "지금 이가 아픈데 오늘 갈 수 있나요?"
+        },
+        "answer": {
+          "en": "We offer emergency and same-day care, including tooth pain relief. Please call us at {phone} to check same-day availability.",
+          "es": "Ofrecemos atención de emergencia y citas el mismo día, incluido alivio del dolor dental. Llámanos al {phone} para consultar disponibilidad hoy.",
+          "ko": "당일 응급 진료를 합니다. {phone}로 전화 주시면 오늘 가능한 시간을 확인해 드립니다."
+        }
+      },
+      {
+        "question": {
+          "en": "Do you offer braces or Invisalign?",
+          "es": "¿Ofrecen brackets o Invisalign?",
+          "ko": "교정이나 인비절라인도 하나요?"
+        },
+        "answer": {
+          "en": "Yes. We offer orthodontic consultations, traditional braces and clear aligners (e.g., Invisalign®). Dr. Pi has two additional years of specialized orthodontic training.",
+          "es": "Sí. Ofrecemos consultas de ortodoncia, brackets tradicionales y alineadores transparentes (como Invisalign®). El Dr. Pi cuenta con dos años adicionales de formación especializada en ortodoncia.",
+          "ko": "네, 일반 교정과 인비절라인® 같은 투명 교정을 모두 합니다. 원장이 2년간 교정 수련을 더 받았습니다."
+        }
+      },
+      {
+        "question": {
+          "en": "How do I find your office?",
+          "es": "¿Cómo llego a la clínica?",
+          "ko": "병원은 어떻게 찾아가나요?"
+        },
+        "answer": {
+          "en": "Look for the Animal Hospital from the 183A frontage road. We are in the building just south of Texas Orthopedics, Building 7, Suite 710. [Get directions](directions)",
+          "es": "Busca el Animal Hospital desde la vía lateral de 183A. Estamos en el edificio justo al sur de Texas Orthopedics, Building 7, Suite 710. [Cómo llegar](directions)",
+          "ko": "183A 옆길(Frontage Rd)에서 동물병원(Animal Hospital)을 찾으세요. Texas Orthopedics 바로 남쪽 건물의 Building 7, Suite 710입니다. [길찾기](directions)"
+        }
+      },
+      {
+        "question": {
+          "en": "How do I stop text messages?",
+          "es": "¿Cómo dejo de recibir mensajes de texto?",
+          "ko": "문자 수신을 중단하려면 어떻게 하나요?"
+        },
+        "answer": {
+          "en": "Reply STOP to any text from JP Dental of Leander and we will confirm that you have been unsubscribed. Reply HELP for assistance. See our [Privacy Policy](privacy-policy) for details.",
+          "es": "Responde STOP a cualquier mensaje de JP Dental of Leander y te confirmaremos la baja. Responde HELP si necesitas ayuda. Consulta nuestra [Política de Privacidad](privacy-policy) para más detalles.",
+          "ko": "JP Dental of Leander에서 받은 문자에 STOP이라고 답장하시면 수신 거부 확인 문자를 보내 드립니다. 도움이 필요하시면 HELP라고 답장해 주세요. 자세한 내용은 [개인정보 처리방침](privacy-policy)을 참고해 주세요."
+        }
+      }
+    ]
+  },
+  "bring": {
+    "title": { "en": "What to bring", "es": "Qué traer", "ko": "준비물" },
+    "items": []
+  },
+  "forms": {
+    "title": { "en": "Patient forms", "es": "Formularios para pacientes", "ko": "환자 서류" },
+    "body": { "en": "", "es": "", "ko": "" }
+  },
+  "payment": {
+    "title": { "en": "Payment options", "es": "Opciones de pago", "ko": "결제 안내" },
+    "body": { "en": "", "es": "", "ko": "" }
+  }
+}

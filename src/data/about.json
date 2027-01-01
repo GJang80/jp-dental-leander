@@ -1,0 +1,210 @@
+{
+  "seo": {
+    "title": {
+      "en": "Trusted Care in Leander | JP Dental",
+      "es": "Conoce al Dr. Jae Pi | JP Dental of Leander",
+      "ko": "Jae Pi 원장 소개 | JP Dental of Leander"
+    },
+    "description": {
+      "en": "JP Dental offers gentle, personalized dental care in Leander, TX, focusing on your comfort and healthy smiles.",
+      "es": "Conoce al Dr. Jae Pi, graduado de USC con casi 10 años de experiencia y 2 años de formación adicional en ortodoncia, en JP Dental of Leander.",
+      "ko": "USC 치과대학을 졸업하고 10년 가까이 진료해 온 Jae Pi 원장과 리앤더 JP Dental을 소개합니다."
+    }
+  },
+  "title": {
+    "en": "Meet Dr. Jae Pi",
+    "es": "Conoce al Dr. Jae Pi",
+    "ko": "Dr. Jae Pi"
+  },
+  "lede": {
+    "en": "A heart for people, a mind for precision.",
+    "es": "Vocación por las personas, precisión en cada detalle.",
+    "ko": "마음은 따뜻하게, 진료는 정확하게."
+  },
+  "heroImage": "/assets/img/reception.jpg",
+  "story": {
+    "en": "**Dr. Jae Pi’s journey to dentistry began with a simple but profound motivation: a genuine desire to care for people.** While he possesses a highly analytical background, he chose dentistry because it allows him to build personal connections and improve lives through direct, hands-on care.\n\nKnown for his warm personality and gentle approach, Dr. Pi strives to ensure that every patient feels heard, comfortable, and truly cared for from the moment they walk through our doors.",
+    "es": "**El camino del Dr. Jae Pi hacia la odontología nació de una motivación sencilla pero profunda: un deseo genuino de cuidar a las personas.** Aunque cuenta con una sólida formación analítica, eligió la odontología porque le permite crear vínculos personales y mejorar vidas a través de un cuidado directo y cercano.\n\nConocido por su trato cálido y delicado, el Dr. Pi se esfuerza para que cada paciente se sienta escuchado, cómodo y verdaderamente atendido desde el momento en que cruza nuestras puertas.",
+    "ko": "**사람을 직접 돌보는 일을 하고 싶어 치과의사가 되었습니다.** 분석하고 계산하는 공학을 공부했지만, 환자와 마주 앉아 내 손으로 불편을 덜어 드리는 일에 마음이 끌렸습니다.\n\n성격이 따뜻하고 진료가 부드럽다는 말을 자주 듣습니다. 병원 문을 여시는 순간부터 편안하게, 하고 싶은 말씀을 다 하실 수 있도록 진료합니다."
+  },
+  "storyImage": "/assets/img/dr-pi-exam.jpg",
+  "storyImageAlt": {
+    "en": "Dr. Jae Pi examining a patient at JP Dental",
+    "es": "El Dr. Jae Pi examinando a un paciente en JP Dental",
+    "ko": "환자를 검진하는 Jae Pi 원장"
+  },
+  "expertise": {
+    "title": {
+      "en": "Expertise & education",
+      "es": "Experiencia y formación",
+      "ko": "학력과 경력"
+    },
+    "intro": {
+      "en": "Dr. Pi brings a unique perspective to oral health, combining the meticulous problem-solving skills of an engineer with the artistic precision of a dental surgeon.",
+      "es": "El Dr. Pi aporta una perspectiva única a la salud bucal, combinando la precisión analítica de un ingeniero con la delicadeza artística de un cirujano dental.",
+      "ko": "공학도의 문제 해결력과 치과의사의 섬세함으로 진료합니다."
+    },
+    "credentials": [
+      {
+        "figure": { "en": "DDS", "es": "DDS", "ko": "DDS" },
+        "label": {
+          "en": "Doctor of Dental Surgery",
+          "es": "Doctor en Cirugía Dental",
+          "ko": "치의학 박사"
+        },
+        "sub": {
+          "en": "Herman Ostrow School of Dentistry of USC",
+          "es": "Herman Ostrow School of Dentistry of USC",
+          "ko": "Herman Ostrow School of Dentistry of USC"
+        }
+      },
+      {
+        "figure": { "en": "Almost 10", "es": "Casi 10", "ko": "약 10년" },
+        "label": {
+          "en": "Years as a general dentist",
+          "es": "Años como dentista general",
+          "ko": "일반 치과 진료 경력"
+        },
+        "sub": {
+          "en": "Treating patients of all ages",
+          "es": "Atendiendo a pacientes de todas las edades",
+          "ko": "아이부터 어르신까지"
+        }
+      },
+      {
+        "figure": { "en": "2", "es": "2", "ko": "2년" },
+        "label": {
+          "en": "Additional years of orthodontic training",
+          "es": "Años adicionales en ortodoncia",
+          "ko": "추가 교정 전문 수련"
+        },
+        "sub": {
+          "en": "Braces and clear aligners offered here",
+          "es": "Brackets y alineadores transparentes aquí mismo",
+          "ko": "일반 교정과 투명 교정"
+        }
+      },
+      {
+        "figure": { "en": "UC Berkeley", "es": "UC Berkeley", "ko": "UC Berkeley" },
+        "label": {
+          "en": "Graduate studies",
+          "es": "Estudios de posgrado",
+          "ko": "대학원 과정"
+        },
+        "sub": {
+          "en": "Civil and Environmental Engineering",
+          "es": "Ingeniería Civil y Ambiental",
+          "ko": "토목환경공학"
+        }
+      }
+    ]
+  },
+  "care": {
+    "title": {
+      "en": "Comprehensive care with a personal touch",
+      "es": "Cuidado integral con un toque personal",
+      "ko": "치아 하나가 아니라 전체를 봅니다"
+    },
+    "body": {
+      "en": "With almost 10 years of experience as a general dentist, Dr. Pi provides a wide range of treatments for patients of all ages. His extensive background allows him to handle everything from routine family dentistry to complex restorative work.\n\nFurthermore, his additional two years of specialized orthodontic training enables him to offer a comprehensive approach to dental health. He doesn’t just look at a single tooth; he considers the overall harmony of your smile and long-term oral function.",
+      "es": "Con casi 10 años de experiencia como dentista general, el Dr. Pi ofrece una amplia gama de tratamientos para pacientes de todas las edades, desde revisiones familiares de rutina hasta restauraciones complejas.\n\nAdemás, sus dos años adicionales de formación especializada en ortodoncia le permiten abordar tu salud dental de manera integral: no se fija solo en un diente, sino en la armonía completa de tu sonrisa y su función a largo plazo.",
+      "ko": "10년 가까이 일반 진료를 하며 정기 검진부터 까다로운 보철 치료까지 두루 다뤄 왔습니다. 온 가족이 한곳에서 진료받으실 수 있습니다.\n\n2년간 교정 수련을 더 받은 덕분에, 아픈 이 하나만 보지 않고 전체 치열과 앞으로의 씹는 기능까지 함께 살핍니다."
+    }
+  },
+  "philosophy": {
+    "title": {
+      "en": "Our philosophy",
+      "es": "Nuestra filosofía",
+      "ko": "진료 철학"
+    },
+    "intro": {
+      "en": "Dr. Pi believes that the best dentistry is rooted in trust. He takes great pride in building lasting relationships with his patients, offering thoughtful, individualized treatment plans in a welcoming environment.",
+      "es": "El Dr. Pi cree que la mejor odontología nace de la confianza. Se enorgullece de construir relaciones duraderas con sus pacientes, ofreciendo planes de tratamiento personalizados en un ambiente acogedor.",
+      "ko": "좋은 진료는 믿음에서 시작한다고 생각합니다. 한 분 한 분에게 맞는 치료 계획을 세우고, 오래 믿고 찾으실 수 있는 치과가 되겠습니다."
+    },
+    "quote": {
+      "en": "I became a dentist because I wanted a career dedicated to helping and caring for others.",
+      "es": "Me hice dentista porque quería una carrera dedicada a ayudar y cuidar a los demás.",
+      "ko": "누군가를 돕고 돌보는 일을 평생 하고 싶어서 치과의사가 되었습니다."
+    },
+    "image": ""
+  },
+  "space": {
+    "title": {
+      "en": "Our space",
+      "es": "Nuestra clínica",
+      "ko": "병원 둘러보기"
+    },
+    "intro": {
+      "en": "Step inside JP Dental’s warm, welcoming office in Leander. A comfortable environment for your dental care.",
+      "es": "Conoce nuestra clínica cálida y moderna en Leander, diseñada para tu tranquilidad.",
+      "ko": "편안하게 머무실 수 있도록 꾸몄습니다."
+    },
+    "photos": [
+      {
+        "image": "/assets/img/exterior.jpg",
+        "alt": {
+          "en": "Outside JP Dental of Leander, Building 7, Suite 710",
+          "es": "Exterior de JP Dental of Leander, Building 7, Suite 710",
+          "ko": "JP Dental of Leander 외관, Building 7, Suite 710"
+        }
+      },
+      {
+        "image": "/assets/img/reception.jpg",
+        "alt": {
+          "en": "Front desk with the JP Dental logo on a sage green wall",
+          "es": "Recepción con el logotipo de JP Dental sobre una pared verde salvia",
+          "ko": "세이지 그린 벽에 JP Dental 로고가 있는 접수 데스크"
+        }
+      },
+      {
+        "image": "/assets/img/window-view.jpg",
+        "alt": {
+          "en": "A longhorn in the field, seen from an office window",
+          "es": "Un longhorn en el campo visto desde una ventana de la clínica",
+          "ko": "병원 창밖 들판에 있는 롱혼"
+        }
+      },
+      {
+        "image": "/assets/img/waiting-room.jpg",
+        "alt": {
+          "en": "Waiting room with a green sofa, armchairs and tall windows",
+          "es": "Sala de espera con sofá verde, sillones y ventanales altos",
+          "ko": "초록색 소파와 의자, 높은 창이 있는 대기실"
+        }
+      },
+      {
+        "image": "/assets/img/entry-console.jpg",
+        "alt": {
+          "en": "Entryway console with a mirror, flowers and a succulent",
+          "es": "Consola de entrada con espejo, flores y una suculenta",
+          "ko": "거울과 꽃, 다육식물이 놓인 입구 콘솔"
+        }
+      },
+      {
+        "image": "/assets/img/exterior-night.jpg",
+        "alt": {
+          "en": "JP Dental of Leander lit up at night",
+          "es": "Exterior de JP Dental of Leander iluminado por la noche",
+          "ko": "밤에 불이 켜진 JP Dental of Leander 외관"
+        }
+      },
+      {
+        "image": "/assets/img/hallway.jpg",
+        "alt": {
+          "en": "Hallway leading to the treatment rooms",
+          "es": "Pasillo hacia las salas de tratamiento",
+          "ko": "진료실로 이어지는 복도"
+        }
+      },
+      {
+        "image": "/assets/img/treatment-room.jpg",
+        "alt": {
+          "en": "Treatment room with a dental chair and a wall-mounted TV",
+          "es": "Sala de tratamiento con sillón dental y televisor en la pared",
+          "ko": "치과 의자와 벽걸이 TV가 있는 진료실"
+        }
+      }
+    ]
+  }
+}

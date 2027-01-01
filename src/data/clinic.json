@@ -1,0 +1,62 @@
+{
+  "name": "JP Dental of Leander",
+  "phone": "737-359-0005",
+  "email": "info@jpdentalofleander.com",
+  "bookingUrl": "https://patient.portal.archy.com/p/3e5a35eb-2a36-43ad-a76c-d6edd7ac8663/self-booking",
+  "instagramUrl": "https://www.instagram.com/jpdental_leander/",
+  "instagramHandle": "@jpdental_leander",
+  "addressLine1": "10861 183A Toll Rd, Building 7, Suite 710",
+  "addressLine2": "Leander, TX 78641",
+  "mapsQuery": "JP Dental of Leander, 10861 183A Toll Rd Ste 710, Leander, TX 78641",
+  "formEndpoint": "",
+  "hours": [
+    {
+      "days": { "en": "Monday", "es": "Lunes", "ko": "월요일" },
+      "short": { "en": "Mon", "es": "Lun", "ko": "월" },
+      "open": "09:00",
+      "close": "15:00"
+    },
+    {
+      "days": { "en": "Tuesday", "es": "Martes", "ko": "화요일" },
+      "short": { "en": "Tue", "es": "Mar", "ko": "화" },
+      "open": "",
+      "close": ""
+    },
+    {
+      "days": { "en": "Wednesday", "es": "Miércoles", "ko": "수요일" },
+      "short": { "en": "Wed", "es": "Mié", "ko": "수" },
+      "open": "09:00",
+      "close": "19:00"
+    },
+    {
+      "days": { "en": "Thursday", "es": "Jueves", "ko": "목요일" },
+      "short": { "en": "Thu", "es": "Jue", "ko": "목" },
+      "open": "",
+      "close": ""
+    },
+    {
+      "days": { "en": "Friday", "es": "Viernes", "ko": "금요일" },
+      "short": { "en": "Fri", "es": "Vie", "ko": "금" },
+      "open": "09:00",
+      "close": "17:30"
+    },
+    {
+      "days": { "en": "Saturday", "es": "Sábado", "ko": "토요일" },
+      "short": { "en": "Sat", "es": "Sáb", "ko": "토" },
+      "open": "09:00",
+      "close": "15:00"
+    },
+    {
+      "days": { "en": "Sunday", "es": "Domingo", "ko": "일요일" },
+      "short": { "en": "Sun", "es": "Dom", "ko": "일" },
+      "open": "",
+      "close": ""
+    }
+  ],
+  "languages": [
+    { "en": "English", "es": "Inglés", "ko": "영어" },
+    { "en": "Spanish (Hablamos español)", "es": "Español", "ko": "스페인어 (Hablamos español)" },
+    { "en": "Korean (한국어 진료 가능)", "es": "Coreano (한국어 진료 가능)", "ko": "한국어" }
+  ],
+  "analyticsId": "G-8GHJZJ9DXN"
+}

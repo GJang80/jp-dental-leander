@@ -1,0 +1,111 @@
+---
+import Layout from "./Layout.astro";
+import Icon from "../components/Icon.astro";
+import { clinic, localize, md, mdInline, telHref, ui, type Lang, type Page } from "../lib/site";
+import patients from "../data/patients.json";
+import { imageSize } from "../lib/images";
+
+interface Props {
+  lang: Lang;
+  page: Page;
+}
+const { lang, page } = Astro.props;
+const u = ui(lang);
+const c = localize(patients, lang);
+// Sections the office has not filled in yet stay hidden instead of showing empty boxes.
+const bring: string[] = (c.bring.items ?? []).filter(Boolean);
+const hasForms = Boolean(c.forms.body?.trim());
+const hasPayment = Boolean(c.payment.body?.trim());
+const hasExtra = bring.length > 0 || hasForms || hasPayment;
+---
+<Layout {lang} {page} title={c.seo.title} description={c.seo.description} preloadImage={c.image || undefined}>
+<main id="main">
+  {/* The booking buttons sit in the page top. */}
+  {c.image ? (
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container page-hero-grid">
+        <div class="hero-copy">
+          <h1 id="page-title">{c.title}</h1>
+          <p class="lede">{c.lede}</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href={clinic.bookingUrl} target="_blank" rel="noopener">{u.bookVisit}<span class="sr-only"> {u.newTab}</span></a>
+            <a class="btn btn-secondary" href={telHref}><Icon name="phone" />{u.callNumber(clinic.phone)}</a>
+          </div>
+        </div>
+        <div class="page-hero-photo"><img src={c.image} alt="" fetchpriority="high" {...await imageSize(c.image)}></div>
+      </div>
+    </section>
+  ) : (
+    <section class="page-title" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title">{c.title}</h1>
+        <p class="lede">{c.lede}</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href={clinic.bookingUrl} target="_blank" rel="noopener">{u.bookVisit}<span class="sr-only"> {u.newTab}</span></a>
+          <a class="btn btn-secondary" href={telHref}><Icon name="phone" />{u.callNumber(clinic.phone)}</a>
+        </div>
+      </div>
+    </section>
+  )}
+
+  {/* Every section under the page top is white, so each one after the first drops its top padding. */}
+  <section class="section" id="steps" style={c.image ? undefined : "padding-top:32px"} aria-labelledby="steps-title">
+    <div class="container">
+      <h2 id="steps-title">{c.steps.title}</h2>
+      <ol class="steps">
+        {c.steps.items.map((s: any) => (
+          <li class={s.image ? "has-photo" : undefined}>
+            {s.image && <div class="step-photo"><img src={s.image} alt="" width="800" height="600" loading="lazy"></div>}
+            <div class="step-body">
+              <h3>{s.title}</h3>
+              <p set:html={mdInline(s.text, lang)} />
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  {hasExtra && (
+    <section class="section" style="padding-top:0" aria-label={c.title}>
+      <div class="container np-extra">
+        {bring.length > 0 && (
+          <div>
+            <h2>{c.bring.title}</h2>
+            <ul class="bring-list">{bring.map((item) => <li><Icon name="check" />{item}</li>)}</ul>
+          </div>
+        )}
+        {hasForms && (
+          <div>
+            <h2>{c.forms.title}</h2>
+            <div class="prose" set:html={md(c.forms.body, lang)} />
+          </div>
+        )}
+        {hasPayment && (
+          <div>
+            <h2>{c.payment.title}</h2>
+            <div class="prose" set:html={md(c.payment.body, lang)} />
+          </div>
+        )}
+      </div>
+    </section>
+  )}
+  <section class="section" id="faq" style="padding-top:0" aria-labelledby="faq-title">
+    <div class="container faq-grid">
+      <div class="faq-intro">
+        <h2 id="faq-title">{c.faq.title}</h2>
+        <p set:html={mdInline(c.faq.intro, lang)} />
+        <a class="btn btn-secondary" href={telHref}><Icon name="phone" />{u.callNumber(clinic.phone)}</a>
+      </div>
+      <div class="faq-list">
+        {c.faq.items.map((item: any) => (
+          <details class="faq-item">
+            <summary>{item.question}<Icon name="plus" /></summary>
+            <div class="answer" set:html={md(item.answer, lang)} />
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</main>
+</Layout>

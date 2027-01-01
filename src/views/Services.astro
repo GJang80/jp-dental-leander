@@ -1,0 +1,91 @@
+---
+import Layout from "./Layout.astro";
+import Icon from "../components/Icon.astro";
+import { clinic, href, localize, ui, type Lang, type Page } from "../lib/site";
+import pages from "../data/pages.json";
+import servicesData from "../data/services.json";
+import { imageSize } from "../lib/images";
+
+interface Props {
+  lang: Lang;
+  page: Page;
+}
+const { lang, page } = Astro.props;
+const u = ui(lang);
+const c = localize(pages.services, lang);
+const categories = localize(servicesData.categories, lang);
+const total = String(categories.length).padStart(2, "0");
+---
+<Layout {lang} {page} title={c.seo.title} description={c.seo.description} preloadImage={c.image}>
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container page-hero-grid">
+      <div class="hero-copy">
+        <h1 id="page-title">{c.title}</h1>
+        {c.lede && <p class="lede">{c.lede}</p>}
+      </div>
+      <div class="page-hero-photo"><img src={c.image} alt="" fetchpriority="high" {...await imageSize(c.image)} style="object-position: 50% 35%"></div>
+    </div>
+  </section>
+
+  <nav class="svc-nav" aria-label={u.serviceCategories}>
+    <div class="container">
+      <ul>
+        {categories.map((cat: any, idx: number) => (
+          <li>
+            <a href={`#${cat.id}`}>
+              <span class="svc-nav-num" aria-hidden="true">{String(idx + 1).padStart(2, "0")}</span>
+              <span>{cat.name}</span>
+              <span class="count">{cat.items.length}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section svc-section" aria-label={u.services}>
+    <div class="container svc-rows">
+      {categories.map((cat: any, idx: number) => (
+        <article class="svc-row" id={cat.id} aria-labelledby={`${cat.id}-title`}>
+          <div class="svc-media">
+            {cat.image && (
+              <img src={cat.image} alt={cat.imageAlt} width="1200" height="900" loading={idx === 0 ? "eager" : "lazy"}>
+            )}
+            <div class="svc-overlay">
+              <p class="svc-index" aria-hidden="true">
+                <span>{String(idx + 1).padStart(2, "0")}</span>
+                <span class="svc-index-sep">/</span>
+                <span>{total}</span>
+              </p>
+              {/* The word joiners keep a name from breaking at its middle dot or hyphen (Same-Day). */}
+              <h2 id={`${cat.id}-title`}>{cat.name.replaceAll("·", "\u2060·").replaceAll("-", "-\u2060")}</h2>
+              {cat.summary && <p class="svc-summary">{cat.summary}</p>}
+            </div>
+          </div>
+          <div class="svc-body">
+            <ul class="svc-list">
+              {cat.items.map((item: string) => (
+                <li>
+                  <span class="svc-check" aria-hidden="true"><Icon name="check" /></span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="section tinted svc-insurance-band" aria-label={u.insuranceLink}>
+    <div class="container insurance">
+      <p>{c.insurance}</p>
+      <div class="svc-insurance-actions">
+        <a class="btn btn-primary" href={clinic.bookingUrl} target="_blank" rel="noopener">{u.bookVisit}<span class="sr-only"> {u.newTab}</span></a>
+        <a class="btn btn-secondary" href={href(lang, "insurance")}>{u.insuranceLink}<Icon name="arrow-right" /></a>
+      </div>
+    </div>
+  </section>
+</main>
+</Layout>

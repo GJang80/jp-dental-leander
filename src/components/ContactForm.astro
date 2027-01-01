@@ -1,0 +1,50 @@
+---
+// The contact form. Field names and order match the original site's form.
+import Icon from "./Icon.astro";
+import { clinic, href, ui, type Lang } from "../lib/site";
+
+interface Props {
+  lang: Lang;
+  consent: string;
+}
+const { lang, consent } = Astro.props;
+const u = ui(lang);
+---
+<!-- formEndpoint in src/data/clinic.json: a form service URL (for example Formspree) sends messages directly.
+     While it is empty, Send opens the visitor's email app addressed to the office email. -->
+<form id="contact-form" name="Contact form" data-endpoint={clinic.formEndpoint} data-email={clinic.email} data-phone={clinic.phone} novalidate>
+  <div class="field">
+    <label for="f-name">{u.fullName} <span class="req" aria-hidden="true">*</span></label>
+    <input id="f-name" name="name" type="text" autocomplete="name" placeholder={u.namePh} required aria-describedby="f-name-error">
+    <p class="field-error" id="f-name-error"></p>
+  </div>
+  <div class="field-row">
+    <div class="field">
+      <label for="f-email">{u.email} <span class="req" aria-hidden="true">*</span></label>
+      <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" placeholder={u.emailPh} required aria-describedby="f-email-error">
+      <p class="field-error" id="f-email-error"></p>
+    </div>
+    <div class="field">
+      <label for="f-phone">{u.phone} <span class="req" aria-hidden="true">*</span></label>
+      <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder={u.phonePh} required aria-describedby="f-phone-error">
+      <p class="field-error" id="f-phone-error"></p>
+    </div>
+  </div>
+  <div class="field">
+    <label for="f-message">{u.message} <span class="req" aria-hidden="true">*</span></label>
+    <textarea id="f-message" name="message" placeholder={u.messagePh} required aria-describedby="f-message-error"></textarea>
+    <p class="field-error" id="f-message-error"></p>
+  </div>
+  <fieldset class="field">
+    <legend class="consent-text">{consent}</legend>
+    <div class="choice-row">
+      <label class="choice"><input type="radio" name="sms_consent" value="YES">{u.yes}</label>
+      <label class="choice"><input type="radio" name="sms_consent" value="NO">{u.no}</label>
+    </div>
+  </fieldset>
+  <div class="form-foot">
+    <button class="btn btn-primary" type="submit" name="submit"><Icon name="envelope-simple" /><span>{u.send}</span></button>
+    <a class="small" href={href(lang, "privacy-policy")}>{u.viewPrivacy}</a>
+  </div>
+  <p class="form-status" role="status" aria-live="polite"></p>
+</form>

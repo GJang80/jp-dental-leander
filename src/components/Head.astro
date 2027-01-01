@@ -1,0 +1,76 @@
+---
+// <head> contents for every page: SEO, language alternates, icons, structured data.
+import { href, clinic, type Lang, type Page } from "../lib/site";
+
+interface Props {
+  lang: Lang;
+  page: Page;
+  title: string;
+  description: string;
+  themeColor: { light: string; dark: string };
+  preloadImage?: string;
+  jsonLd?: boolean;
+}
+const { lang, page, title, description, themeColor, preloadImage, jsonLd } = Astro.props;
+const site = Astro.site!.origin;
+const analyticsId = import.meta.env.PROD ? clinic.analyticsId : "";
+const canonical = site + href(lang, page);
+const ld = {
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  name: clinic.name,
+  url: site + "/",
+  telephone: "+1-" + clinic.phone,
+  email: clinic.email,
+  image: site + "/assets/img/exterior.jpg",
+  logo: site + "/assets/img/logo.png",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: clinic.addressLine1,
+    addressLocality: "Leander",
+    addressRegion: "TX",
+    postalCode: "78641",
+    addressCountry: "US",
+  },
+  sameAs: [clinic.instagramUrl],
+  knowsLanguage: ["en", "es", "ko"],
+};
+---
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+<link rel="alternate" hreflang="en" href={site + href("en", page)}>
+<link rel="alternate" hreflang="es" href={site + href("es", page)}>
+<link rel="alternate" hreflang="ko" href={site + href("ko", page)}>
+<link rel="alternate" hreflang="x-default" href={site + href("en", page)}>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content={clinic.name}>
+<meta property="og:locale" content={lang === "ko" ? "ko_KR" : lang === "es" ? "es_US" : "en_US"}>
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={canonical}>
+<meta property="og:image" content={site + "/assets/img/exterior.jpg"}>
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content={themeColor.light}>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+{lang === "ko" && <link rel="stylesheet" href="/assets/fonts/pretendard/pretendardvariable-dynamic-subset.css">}
+{preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high">}
+{jsonLd && <script type="application/ld+json" set:html={JSON.stringify(ld)} />}
+{analyticsId && (
+  <script is:inline define:vars={{ analyticsId, host: Astro.site!.hostname }}>
+    // Google Analytics. Counts visits on the public address only, not previews or local copies.
+    if (location.hostname === host || location.hostname === "www." + host) {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag("js", new Date());
+      window.gtag("config", analyticsId);
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(analyticsId);
+      document.head.append(s);
+    }
+  </script>
+)}
+<slot />

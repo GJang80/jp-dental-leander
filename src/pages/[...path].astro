@@ -1,0 +1,22 @@
+---
+// Every page in both languages: / and /ko/.
+import { LANGS, PAGES, pathParam, type Lang, type Page } from "../lib/site";
+import Home from "../views/Home.astro";
+import About from "../views/About.astro";
+import Services from "../views/Services.astro";
+import Contact from "../views/Contact.astro";
+import NewPatients from "../views/NewPatients.astro";
+import Insurance from "../views/Insurance.astro";
+import Privacy from "../views/Privacy.astro";
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) =>
+    PAGES.map((page) => ({ params: { path: pathParam(lang, page) }, props: { lang, page } })),
+  );
+}
+
+const views = { index: Home, about: About, services: Services, "new-patients": NewPatients, insurance: Insurance, contact: Contact, "privacy-policy": Privacy };
+const { lang, page } = Astro.props as { lang: Lang; page: Page };
+const View = views[page];
+---
+<View {lang} {page} />

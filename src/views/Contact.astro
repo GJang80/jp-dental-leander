@@ -1,0 +1,68 @@
+---
+import Layout from "./Layout.astro";
+import Icon from "../components/Icon.astro";
+import ContactForm from "../components/ContactForm.astro";
+import { clinic, directionsUrl, hoursRows, localize, mapsPlaceUrl, telHref, ui, type Lang, type Page } from "../lib/site";
+import pages from "../data/pages.json";
+import { imageSize } from "../lib/images";
+
+interface Props {
+  lang: Lang;
+  page: Page;
+}
+const { lang, page } = Astro.props;
+const u = ui(lang);
+const c = localize(pages.contact, lang);
+const hours = hoursRows(lang);
+// fixed: a value a browser's page translation must leave as it is (numbers, addresses, handles).
+const rows = [
+  { href: telHref, label: u.call, value: clinic.phone, ext: false, fixed: true },
+  { href: `mailto:${clinic.email}`, label: u.email, value: clinic.email, ext: false, fixed: true },
+  { href: clinic.bookingUrl, label: u.onlineBooking, value: u.bookVisit, ext: true, fixed: false },
+  { href: clinic.instagramUrl, label: u.instagram, value: clinic.instagramHandle, ext: true, fixed: true },
+  { href: directionsUrl, label: u.address, value: `${clinic.addressLine1}, ${clinic.addressLine2}`, ext: true, fixed: true },
+];
+---
+<Layout {lang} {page} title={c.seo.title} description={c.seo.description} preloadImage={c.image}>
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container page-hero-grid">
+      <div class="hero-copy">
+        <h1 id="page-title">{c.title}</h1>
+        <p class="lede">{c.lede}</p>
+      </div>
+      <div class="page-hero-photo"><img src={c.image} alt="" fetchpriority="high" {...await imageSize(c.image)}></div>
+    </div>
+  </section>
+
+  <section class="section" aria-label={c.title}>
+    <div class="container contact-grid">
+      <div>
+        <ul class="contact-list">
+          {rows.map((r) => (
+            <li>
+              <a href={r.href} target={r.ext ? "_blank" : undefined} rel={r.ext ? "noopener" : undefined}>
+                <span class="row-label">{r.label}</span>
+                <span class="row-value" translate={r.fixed ? "no" : undefined}>{r.value}</span>
+                <Icon name={r.ext ? "arrow-up-right" : "arrow-right"} class="arrow" />
+                {r.ext && <span class="sr-only"> {u.newTab}</span>}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <div class="hours">
+          <h2><Icon name="clock" />{u.officeHours}</h2>
+          <dl>{hours.map((h) => <><dt>{h.days}</dt><dd>{h.time}</dd></>)}</dl>
+        </div>
+        <p class="contact-map-link"><a class="btn btn-secondary" href={mapsPlaceUrl} target="_blank" rel="noopener"><Icon name="map-pin" />{u.viewOnMaps}<span class="sr-only"> {u.newTab}</span></a></p>
+      </div>
+
+      <div class="form-panel">
+        <h2>{c.formTitle}</h2>
+        <p set:html={u.requiredNote} />
+        <ContactForm {lang} consent={c.smsConsent} />
+      </div>
+    </div>
+  </section>
+</main>
+</Layout>
